@@ -1,4 +1,0 @@
-This is a test document.
-Second Normal Form means no partial dependency.
-Third Normal Form removes transitive dependency.
-ee thalapathyy
